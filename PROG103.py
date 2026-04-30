@@ -4,7 +4,7 @@
 # ==========================================
 
 # List to store patient records
-patients = []git add
+patients = []
 
 # =========================
 # FUNCTION: Register Patient
